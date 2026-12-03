@@ -1,0 +1,5 @@
+1. [Convert temperatures between Fahrenheit and Celsius](prog-1)
+2. [Generate the nth Fibonacci number](prog-2)
+3. [Print the lyrics to the Christmas carol “The Twelve Days of Christmas,” taking advantage of the repetition in the song](prog-3)
+4. [Given a list of integers, use a vector and return the median (when sorted, the value in the middle position) and mode (the value that occurs most often; a hash map will be helpful here) of the list](prog-4)
+5. [Convert strings to Pig Latin. The first consonant of each word is moved to the end of the word and ay is added, so first becomes irst-fay. Words that start with a vowel have hay added to the end instead (apple becomes apple-hay). Keep in mind the details about UTF-8 encoding](prog-5)
